@@ -18,7 +18,6 @@ The SIOA-REV-2 project is hosted on GitHub at **https://github.com/deltecent/88-
 - **Test programs** — software for verifying board operation
 - **Wiki** — this documentation
 - **Issue tracker** — report bugs or request improvements
-- **Design files** — KiCad schematic, PCB and Gerbers, plus the PDF Technical Reference, are in the [sioa-rev-2 repository](https://github.com/deltecent/sioa-rev-2)
 
 ## Contents
 
